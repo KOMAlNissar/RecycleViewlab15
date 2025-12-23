@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:cardUseCompatPadding="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Exam Name -->
+        <TextView
+            android:id="@+id/examName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="First Exam"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+        <!-- Date Icon -->
+        <ImageView
+            android:id="@+id/examPic"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_below="@id/examName"
+            android:layout_marginTop="12dp"
+            app:srcCompat="@drawable/schedule" />
+
+        <!-- Exam Date -->
+        <TextView
+            android:id="@+id/examDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/examPic"
+            android:layout_alignBottom="@id/examPic"
+            android:layout_marginStart="8dp"
+            android:text="May 23, 2025"
+            android:textSize="15sp"
+            android:textColor="#FFFCFC" />
+
+        <!-- Message Icon -->
+        <ImageView
+            android:id="@+id/examPic2"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_below="@id/examPic"
+            android:layout_marginTop="10dp"
+            app:srcCompat="@drawable/school" />
+
+        <!-- Exam Message -->
+        <TextView
+            android:id="@+id/examMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/examPic2"
+            android:layout_alignBottom="@id/examPic2"
+            android:layout_marginStart="8dp"
+            android:text="Best of Luck"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
