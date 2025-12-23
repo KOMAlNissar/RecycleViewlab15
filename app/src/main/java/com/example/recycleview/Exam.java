@@ -1,37 +1,13 @@
 package com.example.recycleview;
 
 public class Exam {
-    private String name;
-    private String date;
-    private String message;
-    private int image1;
-    private int image2;
+    String name;
+    String date;
+    String time;
 
-    public Exam(String name, String date, String message, int image1, int image2) {
+    public Exam(String name, String date, String time) {
         this.name = name;
         this.date = date;
-        this.message = message;
-        this.image1 = image1;
-        this.image2 = image2;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public String getDate() {
-        return date;
-    }
-
-    public String getMessage() {
-        return message;
-    }
-
-    public int getImage1() {
-        return image1;
-    }
-
-    public int getImage2() {
-        return image2;
+        this.time = time;
     }
 }

@@ -3,7 +3,6 @@ package com.example.recycleview;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
@@ -30,12 +29,9 @@ public class ExamAdapter extends RecyclerView.Adapter<ExamAdapter.ViewHolder> {
     @Override
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
         Exam exam = examList.get(position);
-
-        holder.examName.setText(exam.getName());
-        holder.examDate.setText(exam.getDate());
-        holder.examMessage.setText(exam.getMessage());
-        holder.examPic.setImageResource(exam.getImage1());
-        holder.examPic2.setImageResource(exam.getImage2());
+        holder.tvName.setText(exam.name);
+        holder.tvDate.setText(exam.date);
+        holder.tvTime.setText(exam.time);
     }
 
     @Override
@@ -45,17 +41,13 @@ public class ExamAdapter extends RecyclerView.Adapter<ExamAdapter.ViewHolder> {
 
     static class ViewHolder extends RecyclerView.ViewHolder {
 
-        TextView examName, examDate, examMessage;
-        ImageView examPic, examPic2;
+        TextView tvName, tvDate, tvTime;
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
-
-            examName = itemView.findViewById(R.id.examName);
-            examDate = itemView.findViewById(R.id.examDate);
-            examMessage = itemView.findViewById(R.id.examMessage);
-            examPic = itemView.findViewById(R.id.examPic);
-            examPic2 = itemView.findViewById(R.id.examPic2);
+            tvName = itemView.findViewById(R.id.tvExamName);
+            tvDate = itemView.findViewById(R.id.tvDate);
+            tvTime = itemView.findViewById(R.id.tvTime);
         }
     }
 }

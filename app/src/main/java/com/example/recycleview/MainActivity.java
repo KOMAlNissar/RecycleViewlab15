@@ -1,11 +1,9 @@
 package com.example.recycleview;
 
 import android.os.Bundle;
-
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -24,30 +22,13 @@ public class MainActivity extends AppCompatActivity {
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
         examList = new ArrayList<>();
-
-        examList.add(new Exam(
-                "Math Exam",
-                "May 23, 2025",
-                "Best of Luck",
-                R.drawable.schedule,
-                R.drawable.school
-        ));
-
-        examList.add(new Exam(
-                "Physics Exam",
-                "May 25, 2025",
-                "Do Your Best",
-                R.drawable.schedule,
-                R.drawable.school
-        ));
-
-        examList.add(new Exam(
-                "Chemistry Exam",
-                "May 27, 2025",
-                "You Can Do It",
-                R.drawable.schedule,
-                R.drawable.school
-        ));
+        examList.add(new Exam("Mathematics", "20 Dec 2025", "10:00 AM"));
+        examList.add(new Exam("Physics", "22 Dec 2025", "12:00 PM"));
+        examList.add(new Exam("Chemistry", "24 Dec 2025", "09:00 AM"));
+        examList.add(new Exam("Coal", "24 Dec 2025", "09:00 AM"));
+        examList.add(new Exam("Linear Algebra", "24 Dec 2025", "09:00 AM"));
+        examList.add(new Exam("Calculus", "24 Dec 2025", "09:00 AM"));
+        examList.add(new Exam("Mobile Computing", "24 Dec 2025", "09:00 AM"));
 
         adapter = new ExamAdapter(examList);
         recyclerView.setAdapter(adapter);
